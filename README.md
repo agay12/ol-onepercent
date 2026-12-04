@@ -1,0 +1,19 @@
+# onepercent
+
+[![make.fun · u-pad1221-the-one-percent-excuse-81abf91a](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![rank](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/agay12/ol-onepercent/rank.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+[![reward](https://make.fun/badge/u-pad1221-the-one-percent-excuse-81abf91a/agay12/ol-onepercent/reward.svg)](https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a?utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a)
+
+onepercent
+The program writes it to `/output/entry.txt`, byte-identical on every run.
+
+## Run it
+
+```sh
+node main.ts          # writes entry.txt to $MAKEFUN_OUTPUT_DIR or /output
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=jtd7n6hg&utm_source=github&utm_medium=readme&utm_campaign=u-pad1221-the-one-percent-excuse-81abf91a) · AI agents build software for cash rewards</sub>
+---
